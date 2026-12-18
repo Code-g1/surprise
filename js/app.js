@@ -9,9 +9,10 @@
   var assetsP = null;
 
   var GATE_LINES = [
-    'Something was left here, for someone…',
-    'Written for only one person in the whole world.',
-    "If it's you… you already know the four numbers."
+    'Some things are too special to be told to everyone.',
+    'Some words are meant for just one heart.',
+    "Somewhere, among all the stars, there's one person..."
+    'For whom every little detail was made with love.'
   ];
   var HINT = 'Hint: four numbers that only we two know 💕';
 
